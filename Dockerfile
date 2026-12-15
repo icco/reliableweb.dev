@@ -5,6 +5,7 @@ LABEL org.opencontainers.image.description="A marketing site for book"
 LABEL org.opencontainers.image.licenses=MIT
 
 COPY default.conf /etc/nginx/conf.d/default.conf
+COPY public/ /usr/share/nginx/html/
 
 ENV PORT=8080
 EXPOSE $PORT
